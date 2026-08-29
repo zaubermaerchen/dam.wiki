@@ -54,7 +54,7 @@ Neighboring tools solve different problems:
 
 These are tool-selection boundaries, not a ranking. `dam` is not intended to replace the other tools, and they should not be treated as competitors whose features must be matched.
 
-The README may explain these distinctions for users; [Issue #24](https://github.com/zaubermaerchen/dam/issues/24) tracks that work. For core design decisions, the distinction is a scope test: per-item delay, EOF-driven collection, or command scheduling does not belong in `dam` merely because another nearby tool provides it.
+The README's [Choosing a tool](https://github.com/zaubermaerchen/dam#choosing-a-tool) section explains these distinctions for users. For core design decisions, the distinction is a scope test: per-item delay, EOF-driven collection, or command scheduling does not belong in `dam` merely because another nearby tool provides it.
 
 ## Bound buffering; do not become storage
 
@@ -86,6 +86,6 @@ If the boundary or semantics are unclear, deferring the feature is preferable to
 
 ## Documentation boundary
 
-The [README](https://github.com/zaubermaerchen/dam#readme) is user documentation. It should contain the information needed to install, run, and operate `dam`, including usage, release conditions, stream behavior, diagnostics, and platform limitations. The related-tools comparison tracked in [Issue #24](https://github.com/zaubermaerchen/dam/issues/24) also belongs there.
+The [README](https://github.com/zaubermaerchen/dam#readme) is user documentation. It should contain the information needed to install, run, and operate `dam`, including usage, release conditions, stream behavior, diagnostics, and platform limitations. The related-tools comparison is documented in its [Choosing a tool](https://github.com/zaubermaerchen/dam#choosing-a-tool) section.
 
 The Wiki holds contributor-oriented design rationale: why the core has its current boundaries and how future behavior should be evaluated. Accepted proposals and implementation progress belong in the issue tracker and milestones rather than being duplicated here.
